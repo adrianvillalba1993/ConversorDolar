@@ -1,0 +1,16 @@
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\bin\Debug\net10.0-windows\PruebaConversorDolar.exe
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\bin\Debug\net10.0-windows\PruebaConversorDolar.deps.json
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\bin\Debug\net10.0-windows\PruebaConversorDolar.runtimeconfig.json
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\bin\Debug\net10.0-windows\PruebaConversorDolar.dll
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\bin\Debug\net10.0-windows\PruebaConversorDolar.pdb
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\PruebaConversorDolar.Conversor.resources
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\PruebaConversorDolar.csproj.GenerateResource.cache
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\PruebaConversorDolar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\PruebaConversorDolar.AssemblyInfoInputs.cache
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\PruebaConversorDolar.AssemblyInfo.cs
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\PruebaConversorDolar.csproj.CoreCompileInputs.cache
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\PruebaConversorDolar.dll
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\refint\PruebaConversorDolar.dll
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\PruebaConversorDolar.pdb
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\PruebaConversorDolar.genruntimeconfig.cache
+C:\Users\adrian\source\repos\PruebaConversorDolar\PruebaConversorDolar\obj\Debug\net10.0-windows\ref\PruebaConversorDolar.dll
